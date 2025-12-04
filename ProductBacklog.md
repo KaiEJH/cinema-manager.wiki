@@ -1,0 +1,12 @@
+| **Story ID** | **Epic ID** | **Role** | **User Story** | **Priority** | **Status** | 
+| :--- | :--- | :--- | :--- | :--- | :--- | 
+| **SA-1** | E1 | System Administrator | As a System Administrator, I want to create a new Content Manager account (username and password) so that I can onboard new staff and delegate content responsibilities securely. | P1 | To Do | 
+| **CM-1** | E3 | Content Manager | As a Content Manager, I want to add a new film (title, synopsis, cast, runtime, rating) so that it is available to be scheduled for screenings. | P1 | To Do | 
+| **SA-2** | E2 | System Administrator | As a System Administrator, I want to create and name different auditorium configurations so that Content Managers can easily assign showtimes to specific venues. | P1 | To Do | 
+| **SA-3** | E1 | System Administrator | As a System Administrator, I want to view a list of all existing user accounts and key details like name, id and role so that I can easily oversee user management and initiate modification/deletion actions.| P1 | To Do |
+| **SA-4** | E2 | System Administrator | As a System Administrator, I want to view a list of all existing auditorium configurations including the name and capacity so that I can easily oversee user management and initiate modification/deletion actions.| P1 | To Do |
+| **SA-5** | E1 | System Administrator | As a System Administrator, I want to modify the password or contact information of an existing Content Manager so that I can maintain security and keep contact information current. | P1 | To Do | 
+| **SA-6** | E1 | System Administrator | As a System Administrator, I want to temporarily disable or permanently delete a Content Manager account so that I can restrict access for departing staff members. | P1 | To Do | 
+| **SA-7** | E2 | System Administrator | As a System Administrator, I want to set the global sales tax percentage and any fixed convenience fee for online purchases so that the final ticket price calculations are standardized and legally compliant. | P3 | To Do | 
+| **SA-8** | E2 | System Administrator | As a System Administrator, I want to define the core information (name, address, contact) of the cinema so that these details are displayed correctly on the customer-facing front end. | P2 | To Do | 
+| **CM-2** | E3 | Content Manager | As a Content Manager, I want to edit and update the details of an existing film so that I can correct errors or refresh the synopsis/poster image. | P2 | To Do |
